@@ -1,0 +1,23 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+
+UNITS
+  DATABASE MICRONS 1000 ;
+END UNITS
+
+MACRO teria_logo
+  CLASS BLOCK ;
+  FOREIGN teria_logo 0 0 ;
+  ORIGIN 0 0 ;
+  SIZE 176.000 BY 38.000 ;
+  SYMMETRY X Y ;
+  OBS
+    LAYER Metal2 ;
+      RECT 2.000 2.000 174.000 36.000 ;
+    LAYER Metal3 ;
+      RECT 2.000 2.000 174.000 36.000 ;
+  END
+END teria_logo
+
+END LIBRARY

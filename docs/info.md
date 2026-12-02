@@ -11,7 +11,6 @@ You can also include images in this folder and reference them in the markdown. E
 
 **Teria Scientific 7-Seg BCD & Silicon Art** combines a physical on-die **Teria Scientific silicon art macro** with a sequential **`t-E-r-I-A` & numeric BCD 7-segment display driver**, targeting **Tiny Tapeout `gf180mcuD` (`1x1` tile: `346.64 × 160.72 µm`)**.
 
-![Teria Scientific Silicon Art and 7-Segment Preview](silicon_art_preview.png)
 
 ### 1. Teria Scientific Physical Silicon Art Macro (`teria_logo`)
 - Instantiated directly in RTL as a preserved blackbox macro (`(* keep *) teria_logo logo ();`) and placed at `(85.32, 20.0) µm` inside the `1x1` tile (`176.0 × 38.0 µm` bounding box).
